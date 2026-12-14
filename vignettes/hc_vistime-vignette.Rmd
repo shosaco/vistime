@@ -19,6 +19,7 @@ knitr::opts_chunk$set(
 )
 library(vistime)
 library(highcharter)
+library(magrittr)
 hc_vistime <- function(...) hc_size(vistime::hc_vistime(...), width=700, height=150)
 ```
 
