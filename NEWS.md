@@ -1,11 +1,15 @@
+<<<<<<< HEAD
 # vistime 1.3.1
 ## Bugfixes
 - Highcharter package doesn't bring `%>%` in newer versions, so we added magrittr as `suggests`.
 
+=======
+>>>>>>> 1b6ad367533428be062c643b927a6bddadf5361d
 # vistime 1.3.0
 
 ## New features
 - `vistime()` passes `source` and `customdata` to plot for interactive `Plotly` click or hover events in Shiny (closes #34, thanks @jonocarroll).
+- `col.color` argument can now also refer to a categorical column, not a column containing color names or codes. This way, you can color the plot by a given column without providing explicit colors (closes #20).
 
 ## Bugfixes
 - Now asserts that `col.color` and `col.fontcolor` are string type, i.e. `vistime(dat, col.color = color_column)` fails and `vistime(dat, col.color = "color_column")` succeeds. This was implemented for the other columns already.
