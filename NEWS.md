@@ -1,4 +1,8 @@
-# vistime (development version)
+# vistime 1.3.1
+## Bugfixes
+- Highcharter package doesn't bring `%>%` in newer versions, so we added magrittr as `suggests`.
+
+# vistime 1.3.0
 
 ## New features
 - `vistime()` passes `source` and `customdata` to plot for interactive `Plotly` click or hover events in Shiny (closes #34, thanks @jonocarroll).
