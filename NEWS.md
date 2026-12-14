@@ -1,10 +1,7 @@
-<<<<<<< HEAD
 # vistime 1.3.1
 ## Bugfixes
-- Highcharter package doesn't bring `%>%` in newer versions, so we added magrittr as `suggests`.
+- Highcharter package doesn't bring `%>%` in newer versions, so we added `magrittr` as `suggests`.
 
-=======
->>>>>>> 1b6ad367533428be062c643b927a6bddadf5361d
 # vistime 1.3.0
 
 ## New features
