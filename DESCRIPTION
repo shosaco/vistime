@@ -1,7 +1,7 @@
 Package: vistime
 Title: Pretty Timelines in R
-Version: 1.3.0
-Date: 2026-03-26
+Version: 1.3.1
+Date: 2026-12-15
 Authors@R: c(
     person("Sandro", "Raabe", , "sa.ra.online@posteo.de", role = c("aut", "cre"))
     )
@@ -30,6 +30,7 @@ Suggests:
     rmarkdown,
     testthat (>= 3.0.0),
     covr,
+    magrittr,
     highcharter (> 0.1.0)
 Config/testthat/edition: 3
 VignetteBuilder: 
